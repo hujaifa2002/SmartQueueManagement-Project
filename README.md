@@ -5,7 +5,7 @@ A MERN-stack MVP for a single clinic/hospital. Patients register, choose a depar
 ## Features
 - Patient registration and login (JWT + bcrypt password hashing)
 - Patient token generation and queue status
-- Staff dashboard: call next, complete, skip
+- Staff dashboard: call next, complete, skip   
 - Admin/staff roles, sample departments and counters
 - Socket.IO queue update events
 - Input validation, role-based authorization, Helmet and rate limiting
